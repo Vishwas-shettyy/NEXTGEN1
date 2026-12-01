@@ -1,0 +1,47 @@
+[
+  {
+    "id": "MAT-ASH-01",
+    "name": "Boiler fly ash",
+    "synonyms": ["fly ash", "pulverised fuel ash", "PFA", "coal ash", "biomass ash", "boiler ash"]
+  },
+  {
+    "id": "MAT-BIO-01",
+    "name": "Biomass fuel",
+    "synonyms": ["bagasse", "husk", "rice husk", "agro residue", "coffee grounds", "tea dust"]
+  },
+  {
+    "id": "MAT-PAP-01",
+    "name": "Cartons & kraft paper",
+    "synonyms": ["corrugated", "OCC", "kraft", "carton", "paper scrap"]
+  },
+  {
+    "id": "MAT-MET-01",
+    "name": "Steel scrap",
+    "synonyms": ["steel scrap", "turnings", "swarf", "offcuts", "stamping skeleton", "HMS"]
+  },
+  {
+    "id": "MAT-RUB-01",
+    "name": "Rubber trim & rejects",
+    "synonyms": ["vulcanized rubber", "rubber scrap", "trim", "curing rejects"]
+  },
+  {
+    "id": "MAT-RUB-02",
+    "name": "Reclaim rubber",
+    "synonyms": ["reclaim rubber", "devulcanized rubber"]
+  },
+  {
+    "id": "MAT-PCB-01",
+    "name": "Bare PCBs",
+    "synonyms": ["PCB", "printed circuit board", "laminate trim"]
+  },
+  {
+    "id": "MAT-HAZ-01",
+    "name": "Co-processing residue (regulated)",
+    "synonyms": ["spent carbon", "distillation residue", "resin residue"]
+  },
+  {
+    "id": "MAT-HAZ-02",
+    "name": "Spent copper etchant (regulated)",
+    "synonyms": ["spent etchant", "copper etchant"]
+  }
+]

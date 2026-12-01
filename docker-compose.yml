@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgis/postgis:15-3.4
+    # The official postgis image is amd64-only; Apple Silicon runs it via emulation.
+    platform: linux/amd64
+    environment:
+      POSTGRES_DB: symbio
+      POSTGRES_USER: symbio
+      POSTGRES_PASSWORD: symbio
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U symbio -d symbio"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  pgdata:

@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+/* Brand colours: RULES.md §7 */
+@theme {
+  --color-navy: #0b3a75;
+  --color-orange: #f37021;
+  --color-orange-dark: #d85f14;
+  --color-blue: #1f6feb;
+  --color-teal: #1597a8;
+  --color-green: #2e9e5b;
+  --color-red: #d64545;
+  --color-page: #f4f8fd;
+  --color-ink: #1b2533;
+  --color-muted: #4a5668;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+html {
+  /* RULES.md §1.11: body text ≥ 15px */
+  font-size: 16px;
+}
+
+body {
+  background: var(--color-page);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-blue);
+  outline-offset: 2px;
+}
+
+/* Indeterminate progress bar while a PDF is being read (components/upload/DropZone.tsx) */
+@keyframes slide {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(300%); }
+}

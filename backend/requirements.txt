@@ -1,0 +1,17 @@
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+SQLAlchemy==2.1.9
+psycopg[binary]==3.3.9
+GeoAlchemy2==0.21.0
+pydantic==2.14.4
+pydantic-settings==2.16.3
+passlib[bcrypt]==1.9.5
+# passlib reads bcrypt.__about__, which bcrypt>=4.1 removed; 4.0.1 is the last compatible release
+bcrypt==4.0.1
+PyJWT==2.15.1
+python-multipart==0.0.34
+pymupdf==2.2
+httpx==0.29.0
+pytest==9.2.0
+# dev tool (RULES.md §6: ruff clean)
+ruff==0.17.6
